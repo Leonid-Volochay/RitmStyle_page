@@ -5,4 +5,34 @@
 body {
     margin: 0;
     font-family: 'Manrope', sans-serif;
+    background-color: var(--bg-color-main);
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: unset;
+}
+
+.container {
+    margin: 0 auto;
+    max-width: 1300px;
+    padding: 0 10px;
+}
+
+.button {
+    padding: 9px 15px;
+    font-size: 13px;
+    font-weight: 600;
+    border: none;
+    border-radius: 3px;
+
+    &:hover {
+        cursor: pointer;
+    }
 }
